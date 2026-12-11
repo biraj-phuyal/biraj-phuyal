@@ -8,7 +8,7 @@ I'm a 42 Lisboa's student and a Full-Stack Enthusiast.
     "currentProject":
         {
             "name": "Transcendence",
-            "description": "Building an website with lots of features for users"
+            "description": "Building a website with lots of features for users"
         }
 }
 ```
