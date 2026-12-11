@@ -7,8 +7,8 @@ I'm a 42 Lisboa's student and a Full-Stack Web Enthusiast.
     "name": "Biraj Phuyal"
     "currentProject":
         {
-            "name": "Webserver",
-            "description": "Building an NGINX-inspired HTTP/1.1 web server"
+            "name": "Transcendence",
+            "description": "Building an website with lots of features for users"
         }
 }
 ```
@@ -16,9 +16,9 @@ I'm a 42 Lisboa's student and a Full-Stack Web Enthusiast.
 <details>
   <summary>Details</summary>
 
-  - 👨‍💻 **Current Project**: I’m currently doing cub3D of 42 Common Core, which involves 3D graphics rendering from a 2D map.
-  - 📚 **Learning**: Right now, I'm learning about Docker, next.js, react, node.js and express.
-  - ⚡ **Fun Fact**: I have many creative hobbies
+  - 👨‍💻 **Current Project**: I’m currently doing Transcendence of 42 Common Core, which involves a fully built websites with messages, games, etc...
+  - 📚 **Learning**: Right now, I'm learning about Java, node.js, react, vue.js and .NET.
+  - ⚡ **Fun Fact**: I have many creative/art hobbies like singing, dancing, drawing, etc...
 
 </details>
 
