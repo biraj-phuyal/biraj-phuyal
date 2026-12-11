@@ -1,6 +1,6 @@
 ### 👋 Hey Guys
 
-I'm a 42 Lisboa's student and a Full-Stack Web Enthusiast.
+I'm a 42 Lisboa's student and a Full-Stack Enthusiast.
 
 ```json
 {
