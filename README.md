@@ -75,6 +75,6 @@ I'm a 42 Lisboa's student and a Full-Stack Enthusiast.
 
 <p align="center">
     <div align="center" class="icons-social">
-        <a target="_blank" href="https://www.linkedin.com/in/biraj-phuyal-4a6205379/"><img src="https://img.icons8.com/doodle/40/000000/linkedin--v2.png"></a>
+        <a target="_blank" href="https://www.linkedin.com/in/biraj-phuyal/"><img src="https://img.icons8.com/doodle/40/000000/linkedin--v2.png"></a>
     </div>
 </p>
